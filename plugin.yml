@@ -1,0 +1,6 @@
+name: TestAIPlugin
+author: Devin Arena
+version: 1.0
+main: com.devinarena.TestAIPlugin
+api-version: 1.13
+commands:
